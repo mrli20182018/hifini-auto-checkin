@@ -44,7 +44,7 @@ jobs:
             [任务详情](https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }})
 
 
-cleanup:
+  cleanup:
     name: Cleanup old runs
     runs-on: ubuntu-latest
     permissions:
