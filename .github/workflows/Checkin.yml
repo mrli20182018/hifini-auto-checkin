@@ -56,5 +56,7 @@ jobs:
         with:
           token: ${{ github.token }}
           repository: ${{ github.repository }}
-          retain_days: 10
-          keep_minimum_runs: 6 
+          retain_days: 1
+          # 只保留最近 5 个
+          keep_minimum_runs: 5
+          delete_workflow_pattern: "HIFITI-Auto-Checkin"
